@@ -1,7 +1,7 @@
 // Offline cache for the web build (the Android app loads from the APK and does not need it).
 // Install saves the whole game (page, code, styles, icons) straight away, so it works offline
 // after the very first visit. The page is network-first with a short wait, so updates still arrive.
-const CACHE = 'overburden-v0.9.6';
+const CACHE = 'overburden-v0.9.6-r2';
 const SHELL = ['./', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
